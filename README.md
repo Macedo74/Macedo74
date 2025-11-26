@@ -49,8 +49,5 @@ Eu transito entre áreas completamente diferentes — do social ao artístico, d
 |-----------------|---------------|
 | ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=macedo74&theme=github) | ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=macedo74&theme=github) |
 
-Me encontre também no Instagram: <br>
-[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/valmirmacedo74)
-
-
+[![Instagram Badge](https://img.shields.io/badge/Instagram%20-%20@valmirmacedo74-%23E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/valmirmacedo74)
 
