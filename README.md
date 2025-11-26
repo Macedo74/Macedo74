@@ -25,10 +25,6 @@ Conceitos iniciais de desenvolvimento web e boas práticas em tecnologia
 
 Projetos simples de front-end para ganhar experiência
 
-Iniciativas sociais e culturais
-
-Escrita criativa e composição musical
-
 💬 <strong>Ask me about...</strong>
 
 Setor social e políticas públicas
