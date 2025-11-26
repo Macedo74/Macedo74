@@ -17,7 +17,10 @@ Desenvolvimento profissional na área social
 
 🌱 <strong>I’m currently learning...</strong>
 
-Programação no DevClub: (HTML, CSS, Git/GitHub e próximos módulos) 
+- ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=white)
+- ![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white)
+- ![GitHub](https://img.shields.io/badge/GitHub-%2312100E?style=for-the-badge&logo=github&logoColor=white)
+- ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 Conceitos iniciais de desenvolvimento web e boas práticas em tecnologia
 
