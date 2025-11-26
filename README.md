@@ -7,7 +7,7 @@ Paralelamente, desenvolvo projetos artísticos como compositor e escritor. Algum
 
 Estou em transição para a área de tecnologia e estudo programação no DevClub, já tendo concluído módulos de HTML, CSS e Git/GitHub — com foco em construir uma base sólida para desenvolvimento web.
 
-🔭 I’m currently working on...
+🔭 <strong>I’m currently working on...</strong>
 
 Aperfeiçoar meus conhecimentos em desenvolvimento web
 
@@ -15,13 +15,13 @@ Projetos pessoais de escrita e composição
 
 Desenvolvimento profissional na área social
 
-🌱 I’m currently learning...
+🌱 <strong>I’m currently learning...</strong>
 
 Programação no DevClub: (HTML, CSS, Git/GitHub e próximos módulos) 
 
 Conceitos iniciais de desenvolvimento web e boas práticas em tecnologia
 
-👯 I’m looking to collaborate on...
+👯 <strong>I’m looking to collaborate on...</strong>
 
 Projetos simples de front-end para ganhar experiência
 
@@ -29,7 +29,7 @@ Iniciativas sociais e culturais
 
 Escrita criativa e composição musical
 
-💬 Ask me about...
+💬 <strong>Ask me about...</strong>
 
 Setor social e políticas públicas
 
@@ -37,11 +37,11 @@ Seguros e transporte de carga rodoviária
 
 Escrita, poesia e composição
 
-📫 How to reach me:
+📫 <strong>How to reach me:</strong>
 
 E-mail: valmirmacedo@gmail.com
 
-⚡ Fun fact:
+⚡ <strong>Fun fact:</strong>
 
 Eu transito entre áreas completamente diferentes — do social ao artístico, do transporte à tecnologia — e isso me dá uma visão ampla, humana e multidisciplinar do mundo.
 
