@@ -3,7 +3,7 @@ I’m Valmir Macedo
 
 Atualmente trabalho na Secretaria de Desenvolvimento Social do Estado de São Paulo, contribuindo para políticas públicas e ações sociais. Tenho uma trajetória profissional sólida, com vasta experiência no setor de seguros e no transporte de cargas rodoviárias, onde atuei por muitos anos em funções estratégicas e operacionais.
 
-Paralelamente, desenvolvo projetos artísticos como compositor e escritor. Algumas das minhas canções e poemas foram publicados em antologias poéticas, incluindo trabalhos recentes que unem reflexão, cotidiano e crítica social.
+Possuo algumas canções autorais e participo de publicações em livros de antologias poéticas, como Poetize 2025 Seleção Poesia Brasileira, Antologia O que me Inspira e Conexões Poéticas.
 
 Estou em transição para a área de tecnologia e estudo programação no DevClub, já tendo concluído módulos de HTML, CSS e Git/GitHub — com foco em construir uma base sólida para desenvolvimento web.
 
