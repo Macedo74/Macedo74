@@ -33,8 +33,8 @@ Aplicação web que exibe horário em tempo real, desenvolvida para praticar Jav
 
 Desenvolvimento completo de site institucional com foco em navegação intuitiva, design moderno e experiência responsiva.
 
-🔗 https://studiogalberghini.com.br/
-💻 HTML | CSS
+🔗 https://macedo74.github.io/projeto-studio-g-alberghini/
+💻 HTML | CSS | JavaScript
 
 ---
 
