@@ -20,7 +20,7 @@ Atualmente atuo na Secretaria de Desenvolvimento Social do Estado de São Paulo,
 
 ## 🚀 Projetos
 
-### ⏰ Relógio Digital
+### ⏰ Conversor de Moedas
 
 Aplicação web que exibe horário em tempo real, desenvolvida para praticar JavaScript e manipulação do DOM.
 
