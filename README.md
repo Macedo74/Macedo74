@@ -22,7 +22,7 @@ Atualmente atuo na Secretaria de Desenvolvimento Social do Estado de São Paulo,
 
 ### ⏰ Conversor de Moedas
 
-Aplicação web que exibe horário em tempo real, desenvolvida para praticar JavaScript e manipulação do DOM.
+O projeto foi construído focado na experiência do usuário (UX), garantindo que a interface seja amigável tanto em computadores quanto em dispositivos móveis.
 
 🔗 https://macedo74.github.io/projeto-conversor-de-moedas/
 💻 HTML | CSS | JavaScript
