@@ -61,7 +61,7 @@ Estou aberto a participar de:
 
 * Desenvolvimento web (nível iniciante)
 * Políticas públicas e área social
-* Logística, seguros e transporte
+* Logística, seguros e transporte de carga
 * Escrita, poesia e composição
 
 ---
@@ -69,6 +69,8 @@ Estou aberto a participar de:
 ## 📫 Contato
 
 📧 [valmirmacedo@gmail.com](mailto:valmirmacedo@gmail.com)
+
+(41) 9 9827-4698
 
 ---
 
