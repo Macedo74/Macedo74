@@ -24,7 +24,7 @@ Atualmente atuo na Secretaria de Desenvolvimento Social do Estado de São Paulo,
 
 Aplicação web que exibe horário em tempo real, desenvolvida para praticar JavaScript e manipulação do DOM.
 
-🔗 https://macedo74.github.io/Relogio-Digital/relogio-digital/
+🔗 https://macedo74.github.io/projeto-conversor-de-moedas/
 💻 HTML | CSS | JavaScript
 
 ---
