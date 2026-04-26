@@ -1,52 +1,77 @@
-Hi there 👋
-I’m Valmir Macedo
+# 👋 Olá, eu sou Valmir Macedo
 
-Atualmente trabalho na Secretaria de Desenvolvimento Social do Estado de São Paulo, contribuindo para políticas públicas e ações sociais. Tenho uma trajetória profissional sólida, com vasta experiência no setor de seguros e no transporte de cargas rodoviárias, onde atuei por muitos anos em funções estratégicas e operacionais.
+🎯 Em transição para a área de tecnologia, com foco em desenvolvimento web.
 
-Possuo algumas canções autorais e participo de publicações em livros de antologias poéticas, como Poetize 2025 Seleção Poesia Brasileira, Antologia O que me Inspira e Conexões Poéticas.
+Atualmente atuo na Secretaria de Desenvolvimento Social do Estado de São Paulo, contribuindo com políticas públicas e ações sociais. Tenho uma trajetória sólida nos setores de seguros e transporte de cargas rodoviárias, com experiência em funções operacionais e estratégicas.
 
-Estou em transição para a área de tecnologia e estudo programação no DevClub, já tendo concluído módulos de HTML, CSS e Git/GitHub — com foco em construir uma base sólida para desenvolvimento web.
+💡 Hoje estou direcionando minha carreira para tecnologia, aplicando na prática o que venho aprendendo em desenvolvimento web.
 
-🔭 <strong>I’m currently working on...</strong>
+---
 
-Aperfeiçoar meus conhecimentos em desenvolvimento web
+## 🚀 Tecnologias e ferramentas
 
-Projetos pessoais de escrita e composição
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-333333?style=for-the-badge\&logo=github\&logoColor=white)
 
-Desenvolvimento profissional na área social
+---
 
-🌱 <strong>I’m currently learning...</strong>
+## 🚀 Projetos
 
-- ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26?style=for-the-badge&logo=html5&logoColor=white)
-- ![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white)
-- ![GitHub](https://img.shields.io/badge/GitHub-%2312100E?style=for-the-badge&logo=github&logoColor=white)
-- ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### ⏰ Relógio Digital
 
-Conceitos iniciais de desenvolvimento web e boas práticas em tecnologia
+Aplicação web que exibe horário em tempo real, desenvolvida para praticar JavaScript e manipulação do DOM.
 
-👯 <strong>I’m looking to collaborate on...</strong>
+🔗 https://macedo74.github.io/Relogio-Digital/relogio-digital/
+💻 HTML | CSS | JavaScript
 
-Projetos simples de front-end para ganhar experiência
+---
 
-💬 <strong>Ask me about...</strong>
+### 🌐 Site Institucional – Studio G Alberghini
 
-Setor social e políticas públicas
+Desenvolvimento completo de site institucional com foco em navegação intuitiva, design moderno e experiência responsiva.
 
-Seguros e transporte de carga rodoviária
+🔗 https://studiogalberghini.com.br/
+💻 HTML | CSS
 
-Escrita, poesia e composição
+---
 
-📫 <strong>How to reach me:</strong>
+## 📈 Em desenvolvimento
 
-E-mail: valmirmacedo@gmail.com
+* Projetos práticos com JavaScript
+* Evolução em lógica de programação
+* Criação de interfaces responsivas
+* Construção de portfólio profissional
 
-⚡ <strong>Fun fact:</strong>
+---
 
-Eu transito entre áreas completamente diferentes — do social ao artístico, do transporte à tecnologia — e isso me dá uma visão ampla, humana e multidisciplinar do mundo.
+## 🤝 Vamos colaborar?
 
-| Profile Summary | Top Languages |
-|-----------------|---------------|
-| ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=macedo74&theme=github) | ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=macedo74&theme=github) |
+Estou aberto a participar de:
 
-[![Instagram Badge](https://img.shields.io/badge/Instagram%20-%20@valmirmacedo74-%23E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/valmirmacedo74)
+* Projetos de front-end
+* Desenvolvimento de sites institucionais
+* Iniciativas colaborativas para aprendizado
 
+---
+
+## 💬 Você pode falar comigo sobre:
+
+* Desenvolvimento web (nível iniciante)
+* Políticas públicas e área social
+* Logística, seguros e transporte
+* Escrita, poesia e composição
+
+---
+
+## 📫 Contato
+
+📧 [valmirmacedo@gmail.com](mailto:valmirmacedo@gmail.com)
+
+---
+
+## ⚡ Curiosidade
+
+Minha trajetória une áreas como social, logística, arte e tecnologia — o que me proporciona uma visão prática, humana e multidisciplinar na resolução de problemas.
